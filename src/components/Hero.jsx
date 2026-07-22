@@ -1,4 +1,5 @@
 import CursorGrid from './CursorGrid.jsx'
+import SpecularButton from './SpecularButton.jsx'
 
 export default function Hero({ onEnterGallery, totalCount, likedCount, favCount }) {
   return (
@@ -38,19 +39,50 @@ export default function Hero({ onEnterGallery, totalCount, likedCount, favCount 
         </p>
 
         <div className="hero-actions">
-          <button className="btn btn-primary" onClick={onEnterGallery}>
-            <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
+          <SpecularButton
+            size="lg"
+            radius={28}
+            tint="#B0894F"
+            tintOpacity={0}
+            textColor="#FAF6F0"
+            lineColor="#C4A052"
+            baseColor="#4A3A28"
+            intensity={1.1}
+            shineSize={12}
+            shineFade={38}
+            thickness={1.2}
+            proximity={260}
+            className="specular-button--hero-primary"
+            onClick={onEnterGallery}
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
             开始探索灵感
-          </button>
-          <button className="btn btn-ghost" onClick={() => {
-            onEnterGallery()
-            setTimeout(() => {
-              const el = document.querySelector('.gallery-section')
-              if (el) el.scrollIntoView({ behavior: 'smooth' })
-            }, 100)
-          }}>
+          </SpecularButton>
+
+          <SpecularButton
+            size="lg"
+            radius={28}
+            tint="#2A231E"
+            tintOpacity={0}
+            textColor="rgba(250, 246, 240, 0.85)"
+            lineColor="#8B6B3A"
+            baseColor="#2E2722"
+            intensity={0.8}
+            shineSize={10}
+            shineFade={44}
+            thickness={1}
+            proximity={260}
+            className="specular-button--hero-ghost"
+            onClick={() => {
+              onEnterGallery()
+              setTimeout(() => {
+                const el = document.querySelector('.gallery-section')
+                if (el) el.scrollIntoView({ behavior: 'smooth' })
+              }, 100)
+            }}
+          >
             浏览全部
-          </button>
+          </SpecularButton>
         </div>
 
         <div className="hero-stats">

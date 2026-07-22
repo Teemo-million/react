@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
+import SpecularButton from './SpecularButton.jsx'
 
 export default function DetailModal({
   item, index, total,
@@ -267,14 +268,14 @@ export default function DetailModal({
               className={`action-btn ${liked ? 'liked' : ''}`}
               onClick={() => onToggleLike(item.id)}
             >
-              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              <svg viewBox="0 0 24 24" style={{ fill: 'var(--like-color)' }}><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
               <span className="count">{totalLikes}</span>
             </button>
             <button
               className={`action-btn ${faved ? 'faved' : ''}`}
               onClick={() => onToggleFav(item.id)}
             >
-              <svg viewBox="0 0 24 24"><path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
+              <svg viewBox="0 0 24 24" style={{ fill: 'var(--fav-color)' }}><path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></svg>
               <span className="count">{faved ? 1 : 0}</span>
             </button>
             <div className="comment-input-area">
@@ -286,10 +287,25 @@ export default function DetailModal({
                 onKeyDown={(e) => { if (e.key === 'Enter') handleSendComment() }}
                 placeholder="写下你的评论..."
               />
-              <button className="comment-send" onClick={handleSendComment}>
+              <SpecularButton
+                size="sm"
+                radius={18}
+                tint="#B0894F"
+                tintOpacity={0.08}
+                textColor="#D4A03C"
+                lineColor="#D4A03C"
+                baseColor="#8B6B3A"
+                intensity={1}
+                shineSize={10}
+                shineFade={40}
+                thickness={1.1}
+                proximity={200}
+                className="specular-button--send"
+                onClick={handleSendComment}
+              >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
                 发送
-              </button>
+              </SpecularButton>
             </div>
           </div>
         </div>

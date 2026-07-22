@@ -9,8 +9,6 @@ export default function BackToTop() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  if (!visible) return null
-
   return (
     <div
       className={`back-to-top ${visible ? 'visible' : ''}`}
