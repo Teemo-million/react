@@ -1,6 +1,27 @@
+import CursorGrid from './CursorGrid.jsx'
+
 export default function Hero({ onEnterGallery, totalCount, likedCount, favCount }) {
   return (
     <section className="hero">
+      {/* Cursor Grid 鼠标交互动效层 */}
+      <div className="cursor-grid-layer">
+        <CursorGrid
+          cellSize={64}
+          color="#C4A052"
+          radius={150}
+          falloff="smooth"
+          holdTime={400}
+          fadeDuration={800}
+          lineWidth={1.4}
+          maxOpacity={0.85}
+          fillOpacity={0.04}
+          gridOpacity={0}
+          cellRadius={3}
+          clickPulse={true}
+          pulseSpeed={600}
+        />
+      </div>
+
       <div className="hero-content">
         <div className="hero-badge">
           <span className="dot"></span>
