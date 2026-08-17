@@ -1,8 +1,8 @@
 // ============================================
 // AI设计灵感库 - 数据文件
 // 此文件由 generate_data.py / ai_tag.py 自动生成
-// 生成时间: 2026-07-16 19:57:25
-// 图片总数: 18
+// 同步时间: 2026-08-18 01:31:49
+// 图片总数: 28
 // ============================================
 
 export const inspirationData = [
@@ -560,5 +560,311 @@ export const inspirationData = [
       "场景用途": "入口大堂, 展示区"
     },
     "aiAnalysis": "建筑立面采用模块化网格体系与垂直绿化结合，形成富有韵律的几何肌理；底层通透玻璃幕墙强化公共性，内部暖光木饰面营造亲和力；整体以灰白主调搭配冷色玻璃，平衡科技感与人文温度；可借鉴其竖向绿植系统与商业-办公复合界面的过渡策略。"
+  },
+  {
+    "id": 19,
+    "filename": "20260818_AigcKKKenAIGC场景图 别墅的空间美学设计.jpg",
+    "imagePath": "image/20260818_AigcKKKenAIGC场景图 别墅的空间美学设计.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "【AIGC】场景图 别墅的空间美学设计",
+    "username": "Aigc-KKKen",
+    "likes": 20,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a81522d000000002402e82e?xsec_token=ABT3wmYlyFie5ZixDnBZlWMZbnrMejs4t8RCVTnu8uTWs=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180044/1acc14caac1d1e0af158e336ac401d6f/spectrum/1040g0k0323tvdr7vmu005nfd1r6g85ncrads34g!nd_dft_wlteh_webp_3",
+    "tags": [
+      "住宅建筑",
+      "现代主义, 自然主义",
+      "清水混凝土, 石材, 玻璃, 木饰面",
+      "暖灰色系, 中性色, 低饱和",
+      "入口大堂, 洽谈区"
+    ],
+    "analysis": "该设计以清水混凝土为主体结构，结合天然石材与通透玻璃，营造出刚柔并济的现代滨海住宅气质。空间通过错层布局与悬挑结构强化立体感，室内暖光与室外自然光交织形成柔和明暗过渡，体现‘去装饰化’的极简哲学。棕榈与多肉植物的穿插使用强化了地域性自然意象，适合高端度假住宅或私宅样板间参考。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "住宅建筑",
+      "设计风格": "现代主义, 自然主义",
+      "材料元素": "清水混凝土, 石材, 玻璃, 木饰面",
+      "色彩特征": "暖灰色系, 中性色, 低饱和",
+      "场景用途": "入口大堂, 洽谈区"
+    },
+    "aiAnalysis": "该设计以清水混凝土为主体结构，结合天然石材与通透玻璃，营造出刚柔并济的现代滨海住宅气质。空间通过错层布局与悬挑结构强化立体感，室内暖光与室外自然光交织形成柔和明暗过渡，体现‘去装饰化’的极简哲学。棕榈与多肉植物的穿插使用强化了地域性自然意象，适合高端度假住宅或私宅样板间参考。"
+  },
+  {
+    "id": 20,
+    "filename": "20260818_HY设计海派住宅单元入户门头设计美学效果图.jpg",
+    "imagePath": "image/20260818_HY设计海派住宅单元入户门头设计美学效果图.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "海派住宅单元入户门头设计美学|效果图",
+    "username": "HY设计",
+    "likes": 38,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7ac2800000000024025758?xsec_token=ABg_wuB_v6RdE6msAm1Ci-DR_ER_jDlnu40z0h9grbLws=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180042/600c030e328134776eb4d2da2192b84c/spectrum/1040g0k0323niaaaln0005niv7tmg9c03c930530!nd_dft_wlteh_webp_3",
+    "tags": [
+      "住宅建筑",
+      "现代主义, 东方美学",
+      "石材, 金属, 玻璃, 灯光装置",
+      "暖灰色系, 中性色, 低饱和",
+      "入口大堂"
+    ],
+    "analysis": "两组入口大堂设计均以现代手法诠释东方意境，上图采用弧形悬挑顶棚与通透玻璃门体，营造轻盈悬浮感；下图通过竖向纹理石材与蓝绿色玉石嵌条强化序列感，金色金属线脚提升精致度。整体空间强调材质肌理对比与光影层次，既满足归家仪式感，又具高识别度的社区形象表达，适用于高端住宅项目入口标准化设计参考。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "住宅建筑",
+      "设计风格": "现代主义, 东方美学",
+      "材料元素": "石材, 金属, 玻璃, 灯光装置",
+      "色彩特征": "暖灰色系, 中性色, 低饱和",
+      "场景用途": "入口大堂"
+    },
+    "aiAnalysis": "两组入口大堂设计均以现代手法诠释东方意境，上图采用弧形悬挑顶棚与通透玻璃门体，营造轻盈悬浮感；下图通过竖向纹理石材与蓝绿色玉石嵌条强化序列感，金色金属线脚提升精致度。整体空间强调材质肌理对比与光影层次，既满足归家仪式感，又具高识别度的社区形象表达，适用于高端住宅项目入口标准化设计参考。"
+  },
+  {
+    "id": 21,
+    "filename": "20260818_WayneZeng色彩重组空间快题色彩搭配练习Day15.jpg",
+    "imagePath": "image/20260818_WayneZeng色彩重组空间快题色彩搭配练习Day15.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "色彩重组空间｜快题色彩搭配练习｜Day15",
+    "username": "Wayne_Zeng",
+    "likes": 17,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7b07db000000003300c35c?xsec_token=ABJaF0CwcRrTEWbXlGtNWgkAsmiJe6Ri7IZ6WUAYmiX9o=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180044/5ae2f03835d43a623ecfc90358b83d06/spectrum/1040g34o323nqucge74105onnc3c7oifp1skjq7o!nd_dft_wlteh_webp_3",
+    "tags": [
+      "展览建筑",
+      "自然主义, 东方美学",
+      "金属, 灯光装置",
+      "高对比, 暖灰色系",
+      "展示区"
+    ],
+    "analysis": "该设计以橙红色几何伞状结构为核心，形成多层悬浮式展陈单元，结合灰白山石与流动黑线营造自然意象。空间通过垂直错落的体量组织增强参观动线引导性，暖色主调与黑白背景形成强烈视觉张力，适合用于主题性艺术或文化展览空间，其模块化结构亦具可拆卸重组的实用价值。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "展览建筑",
+      "设计风格": "自然主义, 东方美学",
+      "材料元素": "金属, 灯光装置",
+      "色彩特征": "高对比, 暖灰色系",
+      "场景用途": "展示区"
+    },
+    "aiAnalysis": "该设计以橙红色几何伞状结构为核心，形成多层悬浮式展陈单元，结合灰白山石与流动黑线营造自然意象。空间通过垂直错落的体量组织增强参观动线引导性，暖色主调与黑白背景形成强烈视觉张力，适合用于主题性艺术或文化展览空间，其模块化结构亦具可拆卸重组的实用价值。"
+  },
+  {
+    "id": 22,
+    "filename": "20260818_全球建筑资讯ARCH NEWS阿尔巴尼亚OODA 的石与影.jpg",
+    "imagePath": "image/20260818_全球建筑资讯ARCH NEWS阿尔巴尼亚OODA 的石与影.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "【ARCH NEWS】阿尔巴尼亚OODA 的“石与影”",
+    "username": "全球建筑资讯",
+    "likes": 78,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7d194e000000002c000f01?xsec_token=ABuvNbGyT91hGQAfbifhkm-cc596CfZJFnd909E0h6uEE=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180042/451786f80e2eb90ad74632a8f2f97f2a/spectrum/1040g0k0323prddnamu5g4a1msd5vktkda1tmee8!nd_dft_wlteh_webp_3",
+    "tags": [
+      "住宅建筑,酒店建筑",
+      "现代主义,自然主义",
+      "清水混凝土,玻璃,石材",
+      "暖灰色系,中性色,低饱和",
+      "展示区"
+    ],
+    "analysis": "该建筑采用模块化清水混凝土框架结构，形成多层次露台与开放空间，结合绿植营造垂直花园效果。玻璃幕墙增强通透性与海景视野，暖灰调材质在自然光下呈现柔和肌理。顶部无围合的观景平台强化公共性与仪式感，整体体现当代滨海高端居住/度假空间的生态融合与结构美学，可借鉴其结构逻辑与景观渗透策略。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "住宅建筑,酒店建筑",
+      "设计风格": "现代主义,自然主义",
+      "材料元素": "清水混凝土,玻璃,石材",
+      "色彩特征": "暖灰色系,中性色,低饱和",
+      "场景用途": "展示区"
+    },
+    "aiAnalysis": "该建筑采用模块化清水混凝土框架结构，形成多层次露台与开放空间，结合绿植营造垂直花园效果。玻璃幕墙增强通透性与海景视野，暖灰调材质在自然光下呈现柔和肌理。顶部无围合的观景平台强化公共性与仪式感，整体体现当代滨海高端居住/度假空间的生态融合与结构美学，可借鉴其结构逻辑与景观渗透策略。"
+  },
+  {
+    "id": 23,
+    "filename": "20260818_建筑师阿宅私宅设计苏州新中式雅宅附图纸.jpg",
+    "imagePath": "image/20260818_建筑师阿宅私宅设计苏州新中式雅宅附图纸.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "私宅设计｜苏州新中式雅宅附图纸",
+    "username": "建筑师阿宅",
+    "likes": 66,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7d546f00000000050312fd?xsec_token=ABuvNbGyT91hGQAfbifhkm-VDBS8KFt8REddKbQMnhu9I=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180042/51434d86c49ce00198feb4039976c850/spectrum/1040g34o323q2170vgm4g5qcfnai76l5diveqivo!nd_dft_wgth_webp_3",
+    "tags": [
+      "住宅建筑",
+      "东方美学",
+      "清水混凝土, 石材, 木饰面, 玻璃",
+      "中性色, 低饱和, 高对比"
+    ],
+    "analysis": "该方案为靠近左侧民宅的中式合院住宅，采用传统坡屋顶与白墙灰瓦组合，庭院布局层次分明。通过几何铺装、水景与亭廊形成视觉焦点，体现“天人合一”的空间逻辑。材料以混凝土基底搭配木质栏杆与深灰瓦片，营造沉静内敛的氛围，适合作为高端乡村住宅或文化民宿的参考范本。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "住宅建筑",
+      "设计风格": "东方美学",
+      "材料元素": "清水混凝土, 石材, 木饰面, 玻璃",
+      "色彩特征": "中性色, 低饱和, 高对比",
+      "场景用途": ""
+    },
+    "aiAnalysis": "该方案为靠近左侧民宅的中式合院住宅，采用传统坡屋顶与白墙灰瓦组合，庭院布局层次分明。通过几何铺装、水景与亭廊形成视觉焦点，体现“天人合一”的空间逻辑。材料以混凝土基底搭配木质栏杆与深灰瓦片，营造沉静内敛的氛围，适合作为高端乡村住宅或文化民宿的参考范本。"
+  },
+  {
+    "id": 24,
+    "filename": "20260818_愿望很多的贝大瑞建筑灵感抽象插画01.jpg",
+    "imagePath": "image/20260818_愿望很多的贝大瑞建筑灵感抽象插画01.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "建筑灵感抽象插画01",
+    "username": "愿望很多的贝大瑞",
+    "likes": 21,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7dd002000000002500155a?xsec_token=ABuvNbGyT91hGQAfbifhkm-ZsFZ3sFWLgii-IfllKf-g4=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180043/90aaac6e113f73d0e7a575944550945a/notes_pre_post/1040g3k0323qhn6pp6u005o87m06g9eqsi7cei90!nd_dft_wlteh_webp_3",
+    "tags": [
+      "东方美学",
+      "高对比"
+    ],
+    "analysis": "图像上半部分呈现传统闽南庙宇屋顶的繁复龙形装饰与现代民航客机同框，形成文化符号与当代交通的时空对话；下半部分抽象LOGO将飞檐、宝塔、日轮与船形线条融合，提炼东方意象为现代视觉语言。整体通过强对比色彩（蓝白飞机 vs 艳彩屋脊）与符号化重构，实现传统文化基因在当代设计中的转译，适用于文化主题空间或品牌视觉系统构建。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "",
+      "设计风格": "东方美学",
+      "材料元素": "",
+      "色彩特征": "高对比",
+      "场景用途": ""
+    },
+    "aiAnalysis": "图像上半部分呈现传统闽南庙宇屋顶的繁复龙形装饰与现代民航客机同框，形成文化符号与当代交通的时空对话；下半部分抽象LOGO将飞檐、宝塔、日轮与船形线条融合，提炼东方意象为现代视觉语言。整体通过强对比色彩（蓝白飞机 vs 艳彩屋脊）与符号化重构，实现传统文化基因在当代设计中的转译，适用于文化主题空间或品牌视觉系统构建。"
+  },
+  {
+    "id": 25,
+    "filename": "20260818_杭进峰珠海新金湾高中 入围方案.jpg",
+    "imagePath": "image/20260818_杭进峰珠海新金湾高中 入围方案.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "珠海·新金湾高中 入围方案",
+    "username": "杭进峰",
+    "likes": 23,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7b32a5000000000502b852?xsec_token=ABJaF0CwcRrTEWbXlGtNWgkOD3bP60FOPH44Cg3BdSSBk=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180043/8ada916eb5201e0250e08011d9a3978c/spectrum/1040g0k0323nv0roggm1g5n1phcr199vs5friiq0!nd_dft_wgth_webp_3",
+    "tags": [
+      "办公建筑",
+      "现代主义, 自然主义",
+      "玻璃, 金属, 清水混凝土",
+      "冷色调, 中性色, 低饱和"
+    ],
+    "analysis": "该方案以现代简约手法整合山海景观，建筑群采用模块化体块组合与绿色屋顶系统，强化生态融合；立面以玻璃幕墙与金属框架为主，营造通透轻盈的视觉效果；蓝绿主色调呼应自然环境，形成低饱和度、高辨识度的校园或园区气质；空间布局注重功能分区与流线组织，适合教育或研发类机构，其垂直绿化与开放运动场地体现了人本与可持续设计的平衡。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "办公建筑",
+      "设计风格": "现代主义, 自然主义",
+      "材料元素": "玻璃, 金属, 清水混凝土",
+      "色彩特征": "冷色调, 中性色, 低饱和",
+      "场景用途": ""
+    },
+    "aiAnalysis": "该方案以现代简约手法整合山海景观，建筑群采用模块化体块组合与绿色屋顶系统，强化生态融合；立面以玻璃幕墙与金属框架为主，营造通透轻盈的视觉效果；蓝绿主色调呼应自然环境，形成低饱和度、高辨识度的校园或园区气质；空间布局注重功能分区与流线组织，适合教育或研发类机构，其垂直绿化与开放运动场地体现了人本与可持续设计的平衡。"
+  },
+  {
+    "id": 26,
+    "filename": "20260818_重庆CKGSM重庆城市广场焕新ing室内设计获奖.jpg",
+    "imagePath": "image/20260818_重庆CKGSM重庆城市广场焕新ing室内设计获奖.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "SM重庆城市广场焕新ing，室内设计获奖",
+    "username": "重庆CKG",
+    "likes": 134,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a8109c50000000022017eb7?xsec_token=ABT3wmYlyFie5ZixDnBZlWMd468SSmcehh6Ei14wYW-N8=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180041/ec33ce917335c09a81b18de8d240e305/notes_pre_post/1040g3k0323tma6lgn4305o442vdg8tdscvfk810!nd_dft_wlteh_webp_3",
+    "tags": [
+      "商业建筑",
+      "现代主义, 自然主义",
+      "金属, 玻璃, 木饰面, 灯光装置",
+      "暖灰色系, 中性色, 高对比",
+      "入口大堂"
+    ],
+    "analysis": "项目采用流线型金属幕墙与温润木饰面结合，形成刚柔并济的视觉层次；立面灯光装置强化夜间辨识度，底层通透玻璃增强内外空间渗透；整体营造开放、亲和且具科技感的商业氛围，适用于城市核心商圈的地标性商业体设计。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "商业建筑",
+      "设计风格": "现代主义, 自然主义",
+      "材料元素": "金属, 玻璃, 木饰面, 灯光装置",
+      "色彩特征": "暖灰色系, 中性色, 高对比",
+      "场景用途": "入口大堂"
+    },
+    "aiAnalysis": "项目采用流线型金属幕墙与温润木饰面结合，形成刚柔并济的视觉层次；立面灯光装置强化夜间辨识度，底层通透玻璃增强内外空间渗透；整体营造开放、亲和且具科技感的商业氛围，适用于城市核心商圈的地标性商业体设计。"
+  },
+  {
+    "id": 27,
+    "filename": "20260818_长嘉汇澄子设计美学长嘉汇跃层实地探访.jpg",
+    "imagePath": "image/20260818_长嘉汇澄子设计美学长嘉汇跃层实地探访.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "【设计美学】长嘉汇跃层，实地探访。",
+    "username": "长嘉汇-澄子🍊",
+    "likes": 22,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7dc5790000000005032e55?xsec_token=ABuvNbGyT91hGQAfbifhkm-YLuydFjCp1NOtyBBcT7PGQ=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180043/14856abc5194eef4a7057373a700e048/1040g2sg323qgeijnga005p6f4te2peb14bb5hmg!nd_dft_wlteh_webp_3",
+    "tags": [
+      "酒店建筑",
+      "自然主义",
+      "石材, 木饰面, 灯光装置",
+      "暖灰色系, 中性色, 低饱和",
+      "入口大堂, 洽谈区"
+    ],
+    "analysis": "空间以天然石材与温润木饰面构建主体肌理，搭配雕塑感黑色落地灯与几何纹样陶瓷花器，形成材质与形态的克制对话。暖调灯光弱化硬质边界，营造静谧而富有层次的待客氛围。高脚茶几与层叠书籍强化功能叙事，整体体现自然主义中对材质本真与人文尺度的平衡把控。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "酒店建筑",
+      "设计风格": "自然主义",
+      "材料元素": "石材, 木饰面, 灯光装置",
+      "色彩特征": "暖灰色系, 中性色, 低饱和",
+      "场景用途": "入口大堂, 洽谈区"
+    },
+    "aiAnalysis": "空间以天然石材与温润木饰面构建主体肌理，搭配雕塑感黑色落地灯与几何纹样陶瓷花器，形成材质与形态的克制对话。暖调灯光弱化硬质边界，营造静谧而富有层次的待客氛围。高脚茶几与层叠书籍强化功能叙事，整体体现自然主义中对材质本真与人文尺度的平衡把控。"
+  },
+  {
+    "id": 28,
+    "filename": "20260818_麦图设计CCD 海派法式 PPT设计方案 售楼部会所.jpg",
+    "imagePath": "image/20260818_麦图设计CCD 海派法式 PPT设计方案 售楼部会所.jpg",
+    "date": "20260818",
+    "dateFormatted": "2026-08-18",
+    "title": "CCD 海派法式 PPT设计方案 售楼部会所",
+    "username": "麦图设计",
+    "likes": 19,
+    "pageLink": "https://www.xiaohongshu.com/explore/6a7eb670000000002203131c?xsec_token=ABIKipO-8piYe3XxNbbjn2UIl41SHV92mODTiSSIolrQ4=&xsec_source=pc_search&source=web_explore_feed",
+    "sourceLink": "https://sns-webpic-qc.xhscdn.com/202608180044/2e6b517bdfc038a9625f66c129409570/spectrum/1040g34o323rdmape0m105nmfri50817uafun4gg!nd_dft_wlteh_webp_3",
+    "tags": [
+      "酒店建筑",
+      "自然主义",
+      "石材, 金属, 玻璃, 灯光装置",
+      "暖灰色系, 中性色, 低饱和",
+      "入口大堂, 洽谈区"
+    ],
+    "analysis": "该空间以高耸的拱形穹顶与通透玻璃门构建开阔纵深，结合米白、驼棕等低饱和中性色调营造静谧氛围。大型水晶吊灯与落地绿植形成材质与光影对比，既强化了空间仪式感，又通过自然元素柔化硬质结构。旋转门与对称布局体现功能导向性，适合高端酒店大堂的迎宾与休憩复合需求。",
+    "width": 0,
+    "height": 0,
+    "aiTagged": true,
+    "aiTags": {
+      "建筑类型": "酒店建筑",
+      "设计风格": "自然主义",
+      "材料元素": "石材, 金属, 玻璃, 灯光装置",
+      "色彩特征": "暖灰色系, 中性色, 低饱和",
+      "场景用途": "入口大堂, 洽谈区"
+    },
+    "aiAnalysis": "该空间以高耸的拱形穹顶与通透玻璃门构建开阔纵深，结合米白、驼棕等低饱和中性色调营造静谧氛围。大型水晶吊灯与落地绿植形成材质与光影对比，既强化了空间仪式感，又通过自然元素柔化硬质结构。旋转门与对称布局体现功能导向性，适合高端酒店大堂的迎宾与休憩复合需求。"
   }
-];
+]
+;
